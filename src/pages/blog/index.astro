@@ -14,7 +14,7 @@ allPosts = allPosts.sort((a, b) => new Date(b.data.publishDate).valueOf() - new 
   <div class="container">
     <h1>Portfolio</h1>
     {allPosts.map((post, index) => {
-      const href = `/blog/${post.data.slug}`;
+      const href = `/portfolio/${post.data.slug}`;
       return (
         <div>
           { index !== 0 && <hr /> }
